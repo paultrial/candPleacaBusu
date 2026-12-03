@@ -342,7 +342,7 @@ const BUS_STOPS: BusStopConfig[] = [
         id: '41-dus',
         lineLabel: '41',
         routeLabel: 'Morii - Livada',
-        url: 'https://ratbv.ro/afisaje/41-dus/line_41_20_cl2_ro.html'
+        url: 'https://www.ratbv.ro/afisaje/41-dus/line_41_20_cl2_ro.html'
       }
     ]
   },
