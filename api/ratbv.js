@@ -14,6 +14,8 @@ const ALLOWED_PATHS = new Set([
   '/afisaje/52-dus/line_52_13_cl2_ro.html',
   '/afisaje/52-dus/line_52_13_cl2_ro.html',
   '/afisaje/41-dus/line_41_23_cl2_ro.html',
+  '/afisaje/22-dus/line_22_3_cl2_ro.html',
+  '/afisaje/41-dus/line_41_20_cl2_ro.html',
 ]);
 
 module.exports = async (req, res) => {
