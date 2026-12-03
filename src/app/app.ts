@@ -330,6 +330,23 @@ interface BusStopConfig {
 
 const BUS_STOPS: BusStopConfig[] = [
   {
+    id: 'morii',
+    label: 'Morii',
+    routes: [
+      {
+        id: '22-dus',
+        lineLabel: '22',
+        routeLabel: 'Stadionu - Saturn',
+        url: 'https://www.ratbv.ro/afisaje/22-dus/line_22_3_cl2_ro.html'
+      },{
+        id: '41-dus',
+        lineLabel: '41',
+        routeLabel: 'Morii - Livada',
+        url: 'https://ratbv.ro/afisaje/41-dus/line_41_20_cl2_ro.html'
+      }
+    ]
+  },
+  {
     id: 'liceul-saguna',
     label: 'Șaguna',
     routes: [
